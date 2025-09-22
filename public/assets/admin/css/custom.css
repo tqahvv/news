@@ -1,0 +1,50 @@
+.custom-file-upload {
+    display: inline-block;
+    cursor: pointer;
+    color: #fff;
+    background-color: #007bff;
+    padding: 10px 15px;
+    border-radius: 5px;
+    font-weight: bold;
+    text-align: center;
+    margin: 10px 0;
+}
+
+.custom-file-upload:hover {
+    background-color: #0056b3;
+}
+
+#category-image {
+    display: none; 
+}
+
+#product-images, .product-images {
+    display: none; 
+}
+
+.image-preview {
+    max-width: 200px;
+    max-height: 200px;
+    margin-top: 10px;
+    border: 2px solid #007bff;
+    padding: 5px;
+    border-radius: 5px;
+}
+
+.disabled-panel {
+    opacity: 0.6 !important;
+    cursor: not-allowed;
+    pointer-events: none !important;
+}
+
+.btn-update-category, .btn-update-product{
+    color: green !important;
+}
+
+.btn-delete-category, .btn-delete-product{
+    color: red !important;
+}
+
+.category-image {
+    display: none;
+}
